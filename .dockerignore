@@ -1,0 +1,12 @@
+# Excluir el entorno virtual de Python
+.venv/
+venv/
+
+# Excluir la caché de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Excluir archivos de configuración de IDE
+.idea/
+.vscode/
